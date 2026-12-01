@@ -36,6 +36,7 @@ Today's lecture will be recorded and may be requested via e-mail or Slack.
 | 12-07 (M) | Final Exam | Oral Exam Questions Released |
 | 12-09 (W) | Coding Project | Coding Project - Part 2 |
 | 12-09 (W) | Extra Credit | Create a short video on a networking concept |
+| 12-09 (W) | Eval | Group Evaluation |
 | 12-15 (T) | Final Exam | Tuesday - 7:30 - 9:30 PM |
 | 12-17 (R) | Final Exam | Final day for scheduling an oral exam |
 
