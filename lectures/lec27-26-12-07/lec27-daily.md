@@ -4,7 +4,7 @@
 
 We are at the end of the lecture content for the class with a Final Exam review scheduled for Wednesday.  In today's class, we will explore audio streaming via SIP, revisit video streaming, and then look at net neutrality.  As time allows, we will look at forthcoming trends in networking such as AR / VR, ISAC, and quantum networking.
 
-## Readings - Lecture 26
+## Readings - Lecture 27
 
 * [Chapter 9.2 - Peterson / Davies - Multimedia Applications](https://book.systemsapproach.org/applications/multimedia.html)
 
@@ -13,7 +13,7 @@ We are at the end of the lecture content for the class with a Final Exam review 
 * This Overview
 * Final Exam Question Prompt
 
-## Key Points - In-Class - Lecture 26
+## Key Points - In-Class - Lecture 27
 
 * What is multicast?
 * What is VoIP? VoLTE?
